@@ -1,0 +1,1 @@
+GNU copyright, johnheikens
