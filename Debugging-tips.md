@@ -1,1 +1,2 @@
+# Top to bottom
 to debug a file, always go from the top of the error list to the bottom. some errors might have caused other errors and since intellicode checks errors from top to bottom, you should fix the errors from top to bottom.
