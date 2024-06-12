@@ -4,7 +4,9 @@ https://skripthub.net/tutorials/33
 
 # Nest
 
-(explanation to be added)
+nesting is putting something inside something else, braces in this case.<br>
+wrong braces: ``[(]`` the ( doesn't have a closing charachter!<br>
+good braces: ``[()]``
 
 # Performance
 
