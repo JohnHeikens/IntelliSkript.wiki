@@ -6,6 +6,11 @@ https://skripthub.net/tutorials/33
 
 (explanation to be added)
 
+# Performance
+
+## Braces
+somehow adding extra braces around statements can greatly decrease your performance. please remove them where possible.
+
 ## No matching
 
 ## Unmatched
