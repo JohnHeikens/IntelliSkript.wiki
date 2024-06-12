@@ -11,6 +11,8 @@ https://skripthub.net/tutorials/33
 ## Braces
 somehow adding extra braces around statements can greatly decrease your performance. please remove them where possible.
 
+## Braces
+
 ## No matching
 
 ## Unmatched
