@@ -6,6 +6,6 @@ when you changed a document, other documents won't be revalidated until they are
 ## architecture
 this extension contains a language server running on another thread on the client. it's bundled using webpack.
 
-##publishing
+## publishing
 to package:
 `npm package --pre-release`
