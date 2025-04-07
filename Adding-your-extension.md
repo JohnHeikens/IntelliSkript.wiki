@@ -1,1 +1,1 @@
-to make intelliskript support your addon, create a server and put skript, your addon and the [docs tool](https://github.com/SkriptHub/SkriptHubDocsTool) in the plugins folder. then start the server and run /gendocs.
+to make intelliskript support your addon, create a server and put skript, your addon and the [docs tool](https://github.com/SkriptHub/SkriptHubDocsTool) in the plugins folder. then start the server and run /gendocs. then upload your json file to [this folder](https://github.com/JohnHeikens/IntelliSkript/tree/main/addon-parser/json) and send a pull request.
