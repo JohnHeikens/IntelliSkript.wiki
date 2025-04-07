@@ -9,3 +9,4 @@ this extension contains a language server running on another thread on the clien
 ## publishing
 to package:
 `npm package --pre-release`
+change version: edit in main package.json. be aware that stuff in the main package.json is displayed publicly! 
