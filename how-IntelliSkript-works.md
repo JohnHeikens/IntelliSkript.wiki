@@ -7,7 +7,7 @@ when you changed a document, other documents won't be revalidated until they are
 this extension contains a language server running on another thread on the client. it's bundled using webpack.
 
 ## publishing
-to package:
+to package:\
 `vsce package --pre-release`\
 change version: edit in main package.json. be aware that stuff in the main package.json is displayed publicly!\
 to publish:\
