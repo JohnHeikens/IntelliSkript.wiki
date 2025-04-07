@@ -13,4 +13,5 @@ change version: edit in main package.json. be aware that stuff in the main packa
 to publish:\
 `vsce publish --pre-release`
 
-## debugging after publishing: go to extension page in vs code -> features -> runtime status. also, watch error messages pop up.
+## debugging after publishing:
+go to extension page in vs code -> features -> runtime status. also, watch error messages pop up.
