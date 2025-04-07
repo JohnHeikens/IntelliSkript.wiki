@@ -13,5 +13,8 @@ change version: edit in main package.json. be aware that stuff in the main packa
 to publish:\
 `vsce publish --pre-release`
 
+## debugging as package
+go to extensions in vs code and click ... -> install from VSIX -> go to intelliskript folder and select correct vsix
+
 ## debugging after publishing
 go to extension page in vs code -> features -> runtime status. also, watch error messages pop up.
