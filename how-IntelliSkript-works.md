@@ -11,4 +11,4 @@ to package:
 `vsce package --pre-release`
 change version: edit in main package.json. be aware that stuff in the main package.json is displayed publicly!
 to publish:
-`vsce publish`
+`vsce publish --pre-release`
