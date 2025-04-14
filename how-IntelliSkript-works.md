@@ -26,4 +26,6 @@ we're using these rules for tokenization:
 - all expressions and variables should be greenish
 - not tokenized text should be red
 - all definitions (new names, patterns or comments) should be italic. italic means you can type in roughly anything you want. exception is string, because we don't apply any markup there.
-- pattern references should be bold. those are 'actual' code, so they're important. 
+- pattern references should be bold. those are 'actual' code, so they're important.
+
+to debug tokenization, set the keybind for 'Developer: Inspect Editor Tokens and Scopes' and press it while looking at tokenized skript code.
