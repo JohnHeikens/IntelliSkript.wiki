@@ -18,3 +18,11 @@ go to extensions in vs code and click ... -> install from VSIX -> go to intellis
 
 ## debugging after publishing
 go to extension page in vs code -> features -> runtime status. also, watch error messages pop up.
+
+## tokenization
+we're using these rules for tokenization:
+- types should be blueish
+- all definitions (new names, patterns or comments) should be italic. italic means you can type in roughly anything you want. exception is string, because we don't apply any markup there.
+- all actions should be yellowish
+- all expressions and variables should be greenish
+- not tokenized text should be red
