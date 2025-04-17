@@ -13,6 +13,9 @@ change version: edit in main package.json. be aware that stuff in the main packa
 to publish:\
 `vsce publish --pre-release`
 
+## debugging
+if you see 'could not load source map from browserClientMain.js.map', it could mean that you renamed the workspace folder to include a space. remove the spaces and try again.
+
 ## debugging as package
 go to extensions in vs code and click ... -> install from VSIX -> go to intelliskript folder and select correct vsix
 
