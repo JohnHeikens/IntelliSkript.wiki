@@ -13,7 +13,7 @@ change version: edit in main package.json. be aware that stuff in the main packa
 to publish:\
 `vsce publish --pre-release`
 
-## debugging
+# debugging
 if you see 'could not load source map from browserClientMain.js.map', it could mean that you renamed the workspace folder to include a space. remove the spaces and try again.
 
 ## debugging as package
@@ -32,3 +32,6 @@ we're using these rules for tokenization:
 - pattern references should be bold. those are 'actual' code, so they're important.
 
 to debug tokenization, set the keybind for 'Developer: Inspect Editor Tokens and Scopes' and press it while looking at tokenized skript code.
+
+#tips
+the server doesn't know about the file system; it only calculates what is sent as input to it. therefore, we need to send all files to the server when it starts.
