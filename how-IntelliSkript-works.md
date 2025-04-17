@@ -33,5 +33,5 @@ we're using these rules for tokenization:
 
 to debug tokenization, set the keybind for 'Developer: Inspect Editor Tokens and Scopes' and press it while looking at tokenized skript code.
 
-#tips
+# tips
 the server doesn't know about the file system; it only calculates what is sent as input to it. therefore, we need to send all files to the server when it starts.
