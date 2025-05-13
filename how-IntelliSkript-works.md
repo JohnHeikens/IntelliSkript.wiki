@@ -13,6 +13,8 @@ change version: edit in main package.json. be aware that stuff in the main packa
 to publish:\
 `vsce publish --pre-release`
 
+also upload to open-vsx.org
+
 # debugging
 if you see 'could not load source map from browserClientMain.js.map', it could mean that you renamed the workspace folder to include a space. remove the spaces and try again.
 
