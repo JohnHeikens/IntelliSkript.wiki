@@ -6,6 +6,9 @@ when you changed a document, other documents won't be revalidated until they are
 ## architecture
 this extension contains a language server running on another thread on the client. it's bundled using webpack.
 
+the language server follows the LSP (language server protocol).
+read more about it [here](https://microsoft.github.io/language-server-protocol/specifications/)
+
 ## publishing
 to package:\
 `vsce package --pre-release`\
